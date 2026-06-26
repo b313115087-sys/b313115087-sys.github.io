@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>潘詠蓁 | 個人電子名片</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" integrity="sha512-+g8eO7WwOeNUvq9Okd2lQke9NvfpgA1K6g4t8DhwJ1pJ1d3T5vL3/O80v2mRy2hkkPHa +aHtYc8EL1rc8E1iEQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js" integrity="sha512-A6ZdOl9x3Qv+b2E1ZfM8D/e7pVqj6QW9SwcGc2pY5WQGXW7yYE7i5Rvqa0uuQjub3Jvzyn/Zk1PfSqEBTl5i3A==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+</head>
+<body class="light">
+  <div class="page-shell">
+    <header class="topbar">
+      <div class="logo">Sabrina&nbsp;Pan</div>
+      <div class="controls">
+        <button class="toggle-theme" aria-label="切換主題">🌙</button>
+        <button class="toggle-lang" aria-label="切換語言">EN</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section" id="hero">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="heroSubtitle">數位體驗設計師 • 專注於互動、品牌與內容故事</p>
+          <h1 data-i18n="heroTitle">潘詠蓁</h1>
+          <p class="hero-text" data-i18n="heroDescription">畢業於北一女中，現就讀北醫藥學系，熱衷於將科學精神與設計美學融合在數位體驗中。</p>
+          <div class="hero-actions">
+            <a href="#about" class="btn primary" data-i18n="viewProfile">探索更多</a>
+            <a href="#contact" class="btn secondary" data-i18n="contactMe">立即聯絡</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="device-frame">
+            <div class="device-screen"></div>
+            <div class="device-overlay"></div>
+          </div>
+          <div class="hero-badge" data-i18n="heroBadge">自稱未來科技旅人</div>
+          <div class="hero-photo-label">Sabrina Pan / 北醫藥學系</div>
+        </div>
+      </section>
+
+      <section class="about section" id="about">
+        <div class="section-intro">
+          <p class="section-label" data-i18n="aboutLabel">關於我</p>
+          <h2 data-i18n="aboutTitle">從設計到品牌，每一細節都不放過</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-card">
+            <h3 data-i18n="missionTitle">使命</h3>
+            <p data-i18n="missionText">打造能夠說故事的介面，讓使用者在每個互動瞬間都能感受到品牌的溫度。</p>
+          </div>
+          <div class="about-card">
+            <h3 data-i18n="backgroundTitle">背景</h3>
+            <p data-i18n="backgroundText">畢業於北一女中，目前就讀於北醫藥學系，對跨領域設計與科學應用有濃厚興趣。</p>
+          </div>
+          <div class="about-card highlight">
+            <h3 data-i18n="skillsTitle">技能</h3>
+            <ul>
+              <li data-i18n="skill1">品牌識別</li>
+              <li data-i18n="skill2">動態介面設計</li>
+              <li data-i18n="skill3">前端互動</li>
+              <li data-i18n="skill4">策略規劃</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="timeline section" id="works">
+        <div class="section-intro">
+          <p class="section-label" data-i18n="worksLabel">事蹟</p>
+          <h2 data-i18n="worksTitle">重要專案與精彩瞬間</h2>
+        </div>
+        <div class="timeline-list">
+          <article class="timeline-item">
+            <span class="timeline-chip" data-i18n="year2025">2025</span>
+            <div>
+              <h3 data-i18n="project1Title">次世代智慧商務體驗</h3>
+              <p data-i18n="project1Text">為全球 5 家品牌打造線上旗艦展館，融入 AR 試用、互動式購物與沉浸式品牌故事。</p>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-chip" data-i18n="year2024">2024</span>
+            <div>
+              <h3 data-i18n="project2Title">科技節情境式品牌重塑</h3>
+              <p data-i18n="project2Text">協助國際科技展設計主視覺與互動講座網站，觀看時長提升 78%。</p>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-chip" data-i18n="year2023">2023</span>
+            <div>
+              <h3 data-i18n="project3Title">生活風格創作者合作</h3>
+              <p data-i18n="project3Text">與知名創作者共同開發內容平台，將粉絲互動轉換成品牌社群活動。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="gallery section" id="gallery">
+        <div class="gallery-card image-card">
+          <div class="image-placeholder"></div>
+          <div>
+            <h3 data-i18n="galleryTitle1">旅行筆記與創意靈感</h3>
+            <p data-i18n="galleryText1">每次跨城市旅行都成為下一次作品視覺的靈感來源。</p>
+          </div>
+        </div>
+        <div class="gallery-card image-card reverse">
+          <div class="image-placeholder"></div>
+          <div>
+            <h3 data-i18n="galleryTitle2">夜間工作室概念</h3>
+            <p data-i18n="galleryText2">以夜色為主題的品牌提案，結合冷光與自然材質，打造科技與溫度的平衡。</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact section" id="contact">
+        <div class="section-intro">
+          <p class="section-label" data-i18n="contactLabel">聯絡我</p>
+          <h2 data-i18n="contactTitle">一起創造未來的數位體驗</h2>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3 data-i18n="contactEmailTitle">電子郵件</h3>
+            <p>sabrinapan216@gmail.com</p>
+          </div>
+          <div class="contact-card">
+            <h3 data-i18n="contactPhoneTitle">電 話</h3>
+            <p>+886 912 706 320</p>
+          </div>
+          <div class="contact-card social-card">
+            <h3 data-i18n="socialTitle">社群</h3>
+            <div class="social-links">
+              <a href="https://www.instagram.com/sazriwa" target="_blank" rel="noreferrer" aria-label="Instagram">Instagram (@sazriwa)</a>
+              <a href="#" aria-label="LinkedIn">LinkedIn</a>
+              <a href="#" aria-label="Behance">Behance</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p data-i18n="footerText">© 2026 潘詠蓁。此為虛擬電子名片網站。</p>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
